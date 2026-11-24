@@ -47,12 +47,7 @@
 
       <!-- ── LEFT: Bento scan area ─────────────────────── -->
       <div class="p-4 sm:p-6 flex flex-col gap-3 border-b lg:border-b-0 lg:border-r border-[#e2e8f0]">
-        <div class="text-center">
-          <h2 class="text-[15px] font-semibold text-[#0f172a]">Scan Mushroom</h2>
-          <p class="text-[12px] text-[#64748b] mt-0.5">
-            For best results, capture the mushroom in a bright, well-lit area with no objects blocking it.
-          </p>
-        </div>
+        <h2 class="text-[15px] font-semibold text-[#0f172a] text-center mb-0.5">Scan Mushroom</h2>
 
         <!-- Scan Result tile (shows preview once an image is chosen) -->
         <div class="flex-1 min-h-[220px] sm:min-h-[260px] relative rounded-[20px] border border-[#b0cfb0] bg-[#f8fbf3] overflow-hidden flex items-center justify-center">
