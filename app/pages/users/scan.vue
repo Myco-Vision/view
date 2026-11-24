@@ -47,7 +47,12 @@
 
       <!-- ── LEFT: Bento scan area ─────────────────────── -->
       <div class="p-4 sm:p-6 flex flex-col gap-3 border-b lg:border-b-0 lg:border-r border-[#e2e8f0]">
-        <h2 class="text-[15px] font-semibold text-[#0f172a] text-center mb-0.5">Scan Mushroom</h2>
+        <div class="text-center">
+          <h2 class="text-[15px] font-semibold text-[#0f172a]">Scan Mushroom</h2>
+          <p class="text-[12px] text-[#64748b] mt-0.5">
+            For best results, capture the mushroom in a bright, well-lit area with no objects blocking it.
+          </p>
+        </div>
 
         <!-- Scan Result tile (shows preview once an image is chosen) -->
         <div class="flex-1 min-h-[220px] sm:min-h-[260px] relative rounded-[20px] border border-[#b0cfb0] bg-[#f8fbf3] overflow-hidden flex items-center justify-center">
@@ -65,6 +70,18 @@
             <img :src="previewUrl" alt="Mushroom preview" class="absolute inset-0 w-full h-full object-cover" @error="onPreviewError" />
             <button class="absolute top-2.5 right-2.5 bg-black/50 text-white border-none rounded-md py-[3px] px-2.5 text-[12px] cursor-pointer font-sans" @click="clearImage">✕ Remove</button>
           </template>
+        </div>
+
+        <!-- Instructional Microcopy Prompt -->
+        <div class="flex items-start gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#f0fdf4] border border-[#bbf7d0] text-[#166534]">
+          <svg class="w-4 h-4 text-[#059669] mt-0.5 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <p class="text-[11.5px] leading-relaxed">
+            <strong class="font-semibold">Scanning Tip:</strong> Capture the mushroom in a <strong class="font-semibold">bright, well-lit place</strong> and make sure <strong class="font-semibold">no hands, leaves, or other objects are blocking it</strong> so the AI can clearly see its cap and stem.
+          </p>
         </div>
 
         <!-- Capture + Upload tiles -->
@@ -355,6 +372,13 @@
           class="absolute inset-0 w-full h-full object-cover bg-[#111]"
           @loadeddata="scheduleAutoScan(150)"
         ></video>
+
+        <!-- Top camera instructional prompt -->
+        <div class="absolute top-5 left-0 right-0 flex justify-center px-4 pointer-events-none">
+          <div class="px-4 py-2 rounded-xl bg-black/65 backdrop-blur-sm border border-white/15 text-white text-[12px] text-center max-w-sm leading-snug shadow-md">
+            Capture the mushroom in a <strong class="text-emerald-300">bright place</strong> without any objects blocking it.
+          </div>
+        </div>
 
         <!-- Status pill -->
         <div v-if="scanStatus" class="absolute left-0 right-0 bottom-[120px] flex justify-center px-4 pointer-events-none">
