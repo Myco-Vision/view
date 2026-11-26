@@ -47,6 +47,21 @@ export const SPECIES_BRIEF_CATALOG: Record<string, {
     habitat: 'Potted houseplants, greenhouses, compost piles, and rich garden soil.',
     wikiSlug: 'Leucocoprinus_birnbaumii',
   },
+  'hypsizygus tessellatus': {
+    descriptionRest: ', commonly known as Buna-shimeji or the beech mushroom, is an edible mushroom native to East Asia. It grows in dense clusters with small, marbled brownish-white caps and firm white stems.',
+    habitat: 'Decaying beech and other hardwood trees, logs, and stumps.',
+    wikiSlug: 'Hypsizygus_tessellatus',
+  },
+  'ganoderma': {
+    descriptionRest: ' is a genus of polypore bracket fungi in the family Ganodermataceae. Its tough, woody, shelf-like fruiting bodies often display a shiny, varnished reddish-brown surface and are inedible as culinary mushrooms.',
+    habitat: 'Trunks, roots, and decaying stumps of living or dead hardwood and coniferous trees.',
+    wikiSlug: 'Ganoderma',
+  },
+  'trametes': {
+    descriptionRest: ' is a genus of leathery, fan-shaped polypore fungi that grow in overlapping tiers on wood. Their thin, tough, corky flesh makes them non-edible as a culinary mushroom.',
+    habitat: 'Fallen hardwood logs, dead branches, and decaying tree stumps.',
+    wikiSlug: 'Trametes',
+  },
 }
 
 export function resolveSpeciesBrief(scan: any): SpeciesBriefInfo {

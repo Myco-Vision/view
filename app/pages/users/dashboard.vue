@@ -509,7 +509,7 @@ async function loadDashboardData() {
     const rewardsRes = await $fetch<any>(`${config.public.apiBase}/rewards`, {
       headers: { Authorization: `Bearer ${token}` }
     })
-    rewardPoints.value = rewardsRes.points_balance ?? rewardsRes.available_points ?? 0
+    rewardPoints.value = rewardsRes.reward_points ?? rewardsRes.points_balance ?? rewardsRes.available_points ?? 0
   } catch (err) {
     console.warn('Rewards fetch error:', err)
   }
