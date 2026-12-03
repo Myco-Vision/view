@@ -3,8 +3,8 @@
     <!-- Header -->
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
       <div>
-        <h1 class="text-2xl font-extrabold text-slate-900 tracking-tight">Contribution Rewards</h1>
-        <p class="text-sm text-slate-500 mt-0.5">
+        <h1 class="text-2xl font-extrabold text-white tracking-tight">Contribution Rewards</h1>
+        <p class="text-sm text-slate-300 mt-0.5">
           Earn points by sharing consented mushroom scans to help improve MycoVision's AI, then redeem them for subscription discounts or free months.
         </p>
       </div>
