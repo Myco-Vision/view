@@ -1534,7 +1534,10 @@ function exportCurrentFormPdf() {
   })
 }
 
-const PRINT_BRAND_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C7.03 3 3 7.03 3 12c0 1.1.3 2.15.82 3h16.36c.52-.85.82-1.9.82-3 0-4.97-4.03-9-9-9zm-2.5 12v5a1.5 1.5 0 0 0 1.5 1.5h2a1.5 1.5 0 0 0 1.5-1.5v-5h-5z"/></svg>'
+function getPrintBrandLogo(): string {
+  const origin = typeof window !== 'undefined' ? window.location.origin : ''
+  return `<img src="${origin}/images/mycovision-logo.png" width="24" height="24" alt="MycoVision" style="display: inline-block; vertical-align: middle; object-fit: contain;" />`
+}
 
 function exportSpeciesPdf(sp: Species) {
   const printWindow = window.open('', '_blank', 'width=850,height=950')
@@ -1585,7 +1588,7 @@ function exportSpeciesPdf(sp: Species) {
     </head>
     <body>
       <div class="header">
-        <div class="brand">${PRINT_BRAND_SVG} MycoVision</div>
+        <div class="brand">${getPrintBrandLogo()} MycoVision</div>
         <div class="doc-title">Mushroom Species Datasheet</div>
       </div>
 
@@ -1680,7 +1683,7 @@ function exportCatalogPdf() {
     </head>
     <body>
       <div class="header">
-        <div class="brand">${PRINT_BRAND_SVG} MycoVision Species Catalog</div>
+        <div class="brand">${getPrintBrandLogo()} MycoVision Species Catalog</div>
         <div class="doc-title">Official Database Summary</div>
       </div>
       <div class="summary-bar">

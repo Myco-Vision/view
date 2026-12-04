@@ -10,10 +10,8 @@
     <div class="relative z-10 w-full max-w-md">
       <!-- Brand Header -->
       <div class="flex flex-col items-center mb-6 text-center">
-        <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-amber-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-amber-950/50 mb-3">
-          <svg class="w-7 h-7 text-stone-950" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2C7.03 2 3 6.03 3 11c0 1.25.26 2.44.73 3.52C4.1 15.35 4.8 16 5.6 16h12.8c.8 0 1.5-.65 1.87-1.48.47-1.08.73-2.27.73-3.52 0-4.97-4.03-9-9-9zm-1.5 15h3v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-5z" />
-          </svg>
+        <div class="w-14 h-14 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-lg shadow-amber-950/50 ring-2 ring-amber-400/50 mb-3">
+          <img src="/images/mycovision-logo.png" alt="MycoVision" class="w-full h-full object-contain" />
         </div>
         <span class="text-2xl font-bold tracking-tight text-white">
           Myco<span class="text-emerald-400">Vision</span>

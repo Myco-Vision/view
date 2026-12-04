@@ -27,10 +27,8 @@
         :class="sidebarCollapsed ? 'lg:flex-col lg:gap-2' : ''"
         style="padding: 4px 4px 18px;"
       >
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-400 flex items-center justify-center shadow-lg shadow-emerald-950/50 shrink-0">
-          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2C7.03 2 3 6.03 3 11c0 1.25.26 2.44.73 3.52C4.1 15.35 4.8 16 5.6 16h12.8c.8 0 1.5-.65 1.87-1.48.47-1.08.73-2.27.73-3.52 0-4.97-4.03-9-9-9zm-1.5 15h3v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-5z" />
-          </svg>
+        <div class="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shadow-lg shadow-emerald-950/50 shrink-0">
+          <img src="/images/mycovision-logo.png" alt="MycoVision" class="w-full h-full object-contain" />
         </div>
         <transition name="label-fade">
           <div v-if="!sidebarCollapsed || mobileOpen" class="flex flex-col gap-px flex-1 overflow-hidden">

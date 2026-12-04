@@ -554,7 +554,10 @@ function esc(s: any): string {
     .replace(/'/g, '&#39;')
 }
 
-const PRINT_MUSHROOM_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="color: #059669; display: inline-block; vertical-align: middle;"><path d="M12 2C7.03 2 3 6.03 3 11c0 1.25.26 2.44.73 3.52C4.1 15.35 4.8 16 5.6 16h12.8c.8 0 1.5-.65 1.87-1.48.47-1.08.73-2.27.73-3.52 0-4.97-4.03-9-9-9zm-1.5 15h3v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-5z"/></svg>'
+function getPrintBrandLogo(): string {
+  const origin = typeof window !== 'undefined' ? window.location.origin : ''
+  return `<img src="${origin}/images/mycovision-logo.png" width="24" height="24" alt="MycoVision" style="display: inline-block; vertical-align: middle; object-fit: contain;" />`
+}
 
 function exportScanPdf(item: Mushroom | null) {
   if (!item) return
@@ -687,7 +690,7 @@ function exportScanPdf(item: Mushroom | null) {
 
   <div class="header">
     <div>
-      <div class="brand">${PRINT_MUSHROOM_SVG} MycoVision</div>
+      <div class="brand">${getPrintBrandLogo()} MycoVision</div>
       <div class="brand-tag">Wild Mushroom Intelligence &amp; Forager Biosafety</div>
     </div>
     <div class="doc-meta">

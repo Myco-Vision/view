@@ -6,9 +6,14 @@
       <div class="absolute -top-10 -right-10 w-40 h-40 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none" />
 
       <!-- Title -->
-      <h2 class="relative text-xl font-bold text-white mb-5 tracking-tight">
-        Register to <span class="text-emerald-400">MycoVision</span>
-      </h2>
+      <div class="relative flex items-center gap-3 mb-5">
+        <div class="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shadow-lg shadow-emerald-950/50 shrink-0">
+          <img src="/images/mycovision-logo.png" alt="MycoVision" class="w-full h-full object-contain" />
+        </div>
+        <h2 class="text-xl font-bold text-white tracking-tight">
+          Register to <span class="text-emerald-400">MycoVision</span>
+        </h2>
+      </div>
 
       <!-- Step Progress -->
       <div class="relative flex items-center gap-0 mb-7">
